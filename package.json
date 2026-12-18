@@ -1,0 +1,25 @@
+{
+  "name": "wahh-media-newyear-2027",
+  "version": "2.3.0",
+  "description": "New Year Party 2027 booking website \u2013 WAHH MEDIA \u00d7 The Kaushalya Regency",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/server.js"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "compression": "^1.8.2",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "helmet": "^9.0.0",
+    "multer": "^2.5.0",
+    "pg": "^8.23.1",
+    "sharp": "^0.35.6"
+  },
+  "engines": {
+    "node": "22.x"
+  },
+  "private": true
+}
